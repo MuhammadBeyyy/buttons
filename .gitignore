@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+
+# Local application data (never commit real opportunity data or backups)
+data/*
+!data/.gitkeep
+input/incoming/*
+!input/incoming/.gitkeep
+archive/*
+!archive/.gitkeep
+output/*
+!output/.gitkeep
+backups/*
+!backups/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+~$*.docx

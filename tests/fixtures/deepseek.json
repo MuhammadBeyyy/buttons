@@ -1,0 +1,26 @@
+{
+  "source": "DeepSeek research",
+  "opportunities": {
+    "Conferences, Events and Networking": [
+      {
+        "name": "West Africa Youth Tech Conference",
+        "organizer": "Sahel Tech Network",
+        "eligibility": "Students and young people from West Africa, including Nigeria",
+        "benefits": "Two days of talks, workshops and networking with tech professionals",
+        "cost": "Free to attend",
+        "deadline": "2026-04-30",
+        "registration_link": "https://saheltech.example.org/conference/register",
+        "website": "https://saheltech.example.org"
+      }
+    ],
+    "Scholarships": [
+      {
+        "title": "Global Futures Scholarship for African Students",
+        "organizer": "Global Futures Foundation",
+        "eligibility": "Secondary school graduates from African countries who have secured admission into a university.",
+        "deadline": "30 April 2026",
+        "application_link": "https://globalfutures.example.org/scholarship/apply"
+      }
+    ]
+  }
+}

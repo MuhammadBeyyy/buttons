@@ -1,0 +1,12 @@
+# Runtime dependencies (see README "Dependencies" for the purpose of each one).
+typer>=0.12
+rich>=13.7
+SQLAlchemy>=2.0
+pydantic>=2.6
+python-docx>=1.1
+rapidfuzz>=3.6
+PyYAML>=6.0
+pypdf>=4.0
+
+# Development / testing
+pytest>=8.0

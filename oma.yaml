@@ -1,0 +1,80 @@
+# MPC Ummah Opportunity Manager (MPC OMA) configuration.
+# All paths are relative to the folder that contains this file.
+
+organisation_name: "MPC Ummah Opportunity"
+publication_title: "Weekly Opportunities Report"
+
+# Time zone used to decide what "today" is (deadline checks, week numbers).
+timezone: "Africa/Lagos"
+
+paths:
+  database: data/oma.db
+  incoming: input/incoming
+  archive: archive
+  output: output
+  backups: backups
+  logs: logs
+
+import:
+  # Files larger than this are refused.
+  max_file_size_mb: 20
+  # After importing files from the incoming folder, move them out of it
+  # (a copy of every imported file is always kept in archive/originals/).
+  move_from_incoming_after_import: true
+  # Run "oma process" automatically after "oma import" / "oma paste".
+  process_after_import: true
+
+duplicates:
+  # RapidFuzz similarity scores (0-100) used for duplicate classification.
+  likely_threshold: 88
+  possible_threshold: 72
+  # Same programme, deadlines further apart than this => new application cycle.
+  new_cycle_gap_days: 120
+
+validation:
+  # Treat a missing official source as needing verification (true) or only warn (false).
+  require_official_source: false
+  # Sites that republish opportunities. Links to them are flagged so the
+  # official application page can be found instead.
+  aggregator_domains:
+    - opportunitiesforafricans.com
+    - opportunitydesk.org
+    - opportunitiescorners.com
+    - afterschoolafrica.com
+    - scholarsavenue.org
+    - scholarshipregion.com
+    - scholars4dev.com
+    - youthopportunities.org
+    - youthop.com
+    - myschoolgist.com
+    - scholarshipsads.com
+    - worldscholarshipforum.com
+    - opportunitiescircle.com
+    - jobberman.com
+  shortener_domains:
+    - bit.ly
+    - tinyurl.com
+    - t.co
+    - goo.gl
+    - ow.ly
+    - rb.gy
+    - cutt.ly
+    - shorturl.at
+    - is.gd
+    - buff.ly
+
+publication:
+  font: "Calibri"
+  # One restrained accent colour for headings (hex, no #).
+  accent_color: "1F4E3D"
+  # Approved records whose deadline has passed are left out of the publication.
+  exclude_expired: true
+
+# Optional, OFF by default. When disabled, MPC OMA makes no network requests at all.
+link_check:
+  enabled: false
+  timeout_seconds: 10
+  delay_between_requests_seconds: 2
+  max_links_per_run: 100
+  respect_robots_txt: true
+  user_agent: "MPC-OMA-LinkCheck/1.0"
